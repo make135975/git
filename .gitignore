@@ -18,7 +18,9 @@ venv/
 *.egg-info/
 .ipynb_checkpoints/
 
-# Environment and secrets
+# ---- Secrets ----
+# NOTE: .gitignore only lists *file names* to skip. Never put a real
+# key/token/password in this file itself: .gitignore is tracked and pushed.
 .env
 .env.*
 !.env.example
@@ -27,13 +29,27 @@ venv/
 *.p12
 *.pfx
 secrets/
+secrets.*
+*.secret
+*.token
+credentials.json
+credentials.*
+*.credentials
+.git-local/
 
 # Local tooling / editor
 .vscode/
 .idea/
 *.iml
+*.swp
+*.swo
+
+# OS junk
 .DS_Store
 Thumbs.db
+ehthumbs.db
+desktop.ini
+~$*
 
 # Logs, caches, temp
 *.log
@@ -42,4 +58,3 @@ logs/
 tmp/
 temp/
 *.tmp
-.git-local/
