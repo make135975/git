@@ -1,0 +1,45 @@
+﻿# Dependencies
+node_modules/
+vendor/
+
+# Build output
+dist/
+build/
+out/
+target/
+bin/
+obj/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Local tooling / editor
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs, caches, temp
+*.log
+logs/
+.cache/
+tmp/
+temp/
+*.tmp
+.git-local/
